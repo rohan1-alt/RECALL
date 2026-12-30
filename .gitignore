@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.sqlite*
+desktop/target/
+desktop/gen/
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+*.db
+*.db-*
+.recall-local/
+Thumbs.db
+*.log

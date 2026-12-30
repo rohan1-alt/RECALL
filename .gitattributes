@@ -1,0 +1,10 @@
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.onnx binary
+*.pdf binary
+*.png binary
+*.ico binary
+*.csv -text
+ui/icons.js linguist-vendored
+model/* linguist-vendored
